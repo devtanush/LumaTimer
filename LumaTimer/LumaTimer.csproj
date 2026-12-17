@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>LumaTimer</AssemblyName>
+    <RootNamespace>LumaTimer</RootNamespace>
+    <ApplicationIcon>Assets\Luma.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Assets\Bell.wav" /><Resource Include="Assets\Luma.ico" /></ItemGroup>
+  <ItemGroup Condition="Exists('Native\LumaGlass.dll')"><Content Include="Native\LumaGlass.dll" Link="LumaGlass.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true"/></ItemGroup>
+</Project>
